@@ -116,7 +116,7 @@ In the same bottom terminal I am typing git add for src, tests, package.json, pa
 
 In the bottom terminal I am typing the commit message fix: tax defect, env validation, deterministic tests, and CI Docker budget, because this commit is what Actions will run.
 
-In the bottom terminal I am typing git push -u origin main, because the goal requires a pushed branch. The remote is https://github.com/UGilfoyle/dawn-mercor-project.git. Waiting on the network. Still pushing.
+In the Terminal window on the right, I’m typing `git push -u origin HEAD:repair-retake` to run GitHub Actions on the repaired code. The remote is https://github.com/UGilfoyle/dawn-mercor-project.git.
 
 I am clicking the Google Chrome icon in the Dock at the bottom of the screen. Chrome stays in a normal window. I am not clicking the green full-screen button.
 
@@ -144,4 +144,4 @@ In Finder I am clicking Deliverables.zip in deliverables-live so I can see the t
 
 ## Epilogue
 
-I started from the broken dawn-order-api, reproduced the red tests twice, and split a real tax defect from a clock flake. I typed the service, the Zod env gate, the tests, the Dockerfile, and ci.yml in the center editor, and I saved each one with File, then Save. I pushed main and showed the green Actions run under ten minutes in Chrome. I typed the release summary, exported final output 2.pdf, and built Deliverables.zip with input 1.zip, final output 1.zip, and final output 2.pdf. Accessibility Inspector stayed open. I am clicking TaskRecorder in the Dock, then clicking Stop.
+Summarize what the recording actually shows: the baseline failure, the tax and test fixes, the boot checks, and the changes to Docker and CI. If Actions finished, give the result and elapsed time you saw in Chrome. Mention the PDF and zip once you have created them. Then bring TaskRecorder back from the Dock and click Stop.

@@ -63,27 +63,26 @@ Say the location and the reason as you type.
 7. `tests/orders.test.ts` — keep the test. Pass a frozen clock. Expect tax 12 and total 132. Do not delete the file.
 8. `tests/env.test.ts` — this file proves production boot throws when API_KEY is missing. The file name has no leading dot.
 9. `Dockerfile` — Node 20 slim, three stages, npm ci, user appuser, because the image should not run as root. Do not build it locally.
-10. `.github/workflows/ci.yml` — the quality job runs typecheck and tests, then the Docker job builds the image. Both time out at 10 minutes, which is the acceptance budget.
+10. `.github/workflows/ci.yml` — the quality job runs typecheck and tests, then the Docker job builds the image. Each job has a timeout. Verify the total run duration against the separate 10-minute acceptance budget.
 11. `.gitignore` — node_modules and dist, so they are not committed.
 
-The code for each file is in `docs/write-this/`.
+See the [Word code guide](01-what-to-type.docx) for file-by-file examples.
 
 In the Terminal window on the right, type `npx tsc --noEmit`, then `npm test`. Say you are running them there because they are the same checks CI will run.
 
 ## Push
 
-In that Terminal window, type:
+In that Terminal window, run these commands from `recording-work/dawn-order-api`:
 
 ```bash
-git init
+git init -b repair-retake
 git add src tests package.json package-lock.json tsconfig.json Dockerfile .github .gitignore
 git commit -m "fix: tax defect, env validation, deterministic tests, and CI Docker budget"
 git remote add origin https://github.com/UGilfoyle/dawn-mercor-project.git
-git branch -M main
 git push -u origin HEAD:repair-retake
 ```
 
-Say you are pushing the branch `repair-retake` because `main` already has an older commit and a push to `main` would be rejected.
+Say you are pushing a separate `repair-retake` branch to run CI on the repaired code without changing the documentation branch.
 
 ## Chrome
 
