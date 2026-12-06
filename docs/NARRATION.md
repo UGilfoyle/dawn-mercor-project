@@ -110,13 +110,15 @@ I am clicking File, then Save, in the menu bar at the top.
 
 ## Push and Actions
 
-In the integrated terminal at the bottom I am typing git status, because I want the changed files listed before I commit.
+In the Terminal window on the right, I am running `git init -b repair-retake` from `recording-work/dawn-order-api`, because this folder had no Git repository while I was editing.
 
-In the same bottom terminal I am typing git add for src, tests, package.json, package-lock.json, tsconfig.json, Dockerfile, .github, and .gitignore. I am not adding node_modules.
+In that same Terminal window I am running `git add` for src, tests, package.json, package-lock.json, tsconfig.json, Dockerfile, .github, and .gitignore. I am not adding node_modules.
 
-In the bottom terminal I am typing the commit message fix: tax defect, env validation, deterministic tests, and CI Docker budget, because this commit is what Actions will run.
+In that Terminal window I am committing with the message `fix: tax defect, env validation, deterministic tests, and CI Docker budget`, because this commit is what Actions will run.
 
-In the Terminal window on the right, I’m typing `git push -u origin HEAD:repair-retake` to run GitHub Actions on the repaired code. The remote is https://github.com/UGilfoyle/dawn-mercor-project.git.
+In that Terminal window I am running `git remote add origin https://github.com/UGilfoyle/dawn-mercor-project.git`, because this is the first time this new repository is connected to GitHub.
+
+In that Terminal window I am running `git push -u origin HEAD:repair-retake`, because this publishes the repaired code on its own branch and starts GitHub Actions.
 
 I am clicking the Google Chrome icon in the Dock at the bottom of the screen. Chrome stays in a normal window. I am not clicking the green full-screen button.
 
@@ -137,7 +139,7 @@ In the menu bar at the top I am choosing File, then Export to PDF. In the save d
 
 In Finder, in the window on the left, I am opening deliverables-live and double-clicking final output 2.pdf. Preview opens in a normal window in the center. I am scrolling so the tax fix and the ten minute budget are visible.
 
-In the integrated terminal at the bottom I am typing bash ~/Desktop/Dawn-Task-7kxbfa51/deliverables-live/make-deliverables.sh and pressing Return, because that command builds three files with the exact names the idea lists: input 1.zip is the broken starter, final output 1.zip is the repaired project, and final output 2.pdf is the summary. Deliverables.zip holds those three and nothing else. Waiting on zip. Still packing.
+In the Terminal window on the right I am packing the three files with `zip`, one archive at a time. `input 1.zip` is the broken starter, `final output 1.zip` is the repaired project, and `final output 2.pdf` is the summary I just exported. `Deliverables.zip` holds those three and nothing else.
 
 In Finder I am clicking Deliverables.zip in deliverables-live so I can see the three names.
 

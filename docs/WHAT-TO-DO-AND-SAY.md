@@ -72,7 +72,9 @@ In the Terminal window on the right, type `npx tsc --noEmit`, then `npm test`. S
 
 ## Push
 
-In that Terminal window, run these commands from `recording-work/dawn-order-api`:
+Do not run `git init` at the start. `recording-work/dawn-order-api` has no Git repository yet, so there is no remote to check. Write and test the repair first.
+
+After `npx tsc --noEmit` and `npm test` pass, run these commands from that folder in the Terminal window on the right:
 
 ```bash
 git init -b repair-retake

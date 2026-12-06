@@ -1,7 +1,8 @@
 # Dawn recording guides
 
 This branch contains documentation only. Open the local starter at
-`recording-work/dawn-order-api` to make the repairs.
+`recording-work/dawn-order-api` and edit it before running `git init`.
+There is no remote until the repair is committed and `git remote add` is run.
 
 - [Task goal](docs/TASK-GOAL.md): What to enter in TaskRecorder and read aloud.
 - [Retake steps](docs/WHAT-TO-DO-AND-SAY.md): What to do, what to say, and how to push the repaired branch.
