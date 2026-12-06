@@ -12,4 +12,4 @@ The repaired source is on the separate [`code` branch](https://github.com/UGilfo
 - [Narration examples](docs/NARRATION.md): Sample lines for describing what you do and why.
 - [Narration examples (Word)](docs/02-narration.docx): The Word version of the narration guide.
 - [Release-readiness summary](docs/RELEASE-READINESS.md): What to write before exporting the PDF.
-- [Deliverables](docs/DELIVERABLES.md): Where to save the PDF and how to package the files.
+- [Deliverables](docs/DELIVERABLES.md): The summary file to create, the text to type, the PDF export, and the three zip commands.

@@ -94,7 +94,7 @@ In the address bar at the top of Chrome, open the repo Actions tab. Click the `r
 
 ## PDF
 
-In the Explorer sidebar on the left, create `release-readiness-summary.md` and type it in the center editor.
+In the Explorer sidebar on the left, create `release-readiness-summary.md` and type it in the center editor. Type the three paragraphs in [Deliverables](DELIVERABLES.md), section 1. That page is the file body, then the PDF export, then the three zip commands. Keep the `deliverables-live` folder. The zip commands read the broken starter from it and write the PDF and archives there.
 
 Say, while typing: tax is 12 on a 120 subtotal, the clock is injected, Zod blocks production without API_KEY, and the Actions run is green under 10 minutes.
 
