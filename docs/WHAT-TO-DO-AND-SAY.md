@@ -107,7 +107,9 @@ In Finder, open that PDF so Preview shows it in the center, and scroll it.
 
 ## Zip, typed in Terminal
 
-Do not run the deliverables script. In the Terminal window on the right, type these commands. Say what each zip is for before you press Return.
+Do not run the deliverables script. Create the PDF on camera first. The zip commands do not write the PDF. Full steps and the delete rules are in `docs/DELIVERABLES.md`.
+
+In the Terminal window on the right, type these commands. Say what each zip is for before you press Return.
 
 ```bash
 cd ~/Desktop/Dawn-Task-7kxbfa51/deliverables-live/brownfield-input

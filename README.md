@@ -12,6 +12,7 @@ Look at this repo on the other computer. Type the code on the recording computer
 | `docs/02-narration.docx` | What to say out loud. Every line names the control and where it is on screen. |
 | `docs/NARRATION.md` | The same narration, readable in the browser. |
 | `docs/WHAT-TO-DO-AND-SAY.md` | The retake steps: type the code, say where and why, use Chrome and Terminal, then zip by hand. |
+| `docs/DELIVERABLES.md` | How to create the PDF and the three zip files on camera, and what comes back if you delete them. |
 
 ## Order to type
 
