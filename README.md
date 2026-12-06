@@ -6,6 +6,7 @@ Look at this repo on the other computer. Type the code on the recording computer
 
 | Folder | Use it for |
 |---|---|
+| `docs/TASK-GOAL.md` | The exact sentence to paste into TaskRecorder and read out loud at the start. |
 | `brownfield/` | The broken starter. Tax bug, flaky order ids, Node 18 Docker image, CI that only runs `npm test`. |
 | `docs/write-this/` | The code to type, one file at a time. |
 | `docs/01-what-to-type.docx` | The same code, plus the terminal commands, in order. |
