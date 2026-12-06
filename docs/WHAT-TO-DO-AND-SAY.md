@@ -107,15 +107,19 @@ In Finder, open that PDF so Preview shows it in the center, and scroll it.
 
 ## Zip, typed in Terminal
 
-Do not run the deliverables script. Create the PDF on camera first. The zip commands do not write the PDF. Full steps and the delete rules are in `docs/DELIVERABLES.md`.
-
-In the Terminal window on the right, type these commands. Say what each zip is for before you press Return.
+Do not run the deliverables script. Create the PDF on camera first. The zip commands do not write the PDF. Open the Terminal app. The starting folder does not matter, because each block begins with `cd`. Type one block, wait until it finishes, then type the next. Full paths and delete rules are in `docs/DELIVERABLES.md`.
 
 ```bash
 cd ~/Desktop/Dawn-Task-7kxbfa51/deliverables-live/brownfield-input
 zip -r "../input 1.zip" dawn-order-api -x '*/node_modules/*' '*/.git/*'
+```
+
+```bash
 cd ~/Desktop/Dawn-Task-7kxbfa51/recording-work
 zip -r "../deliverables-live/final output 1.zip" dawn-order-api -x '*/node_modules/*' '*/.git/*' '*/dist/*'
+```
+
+```bash
 cd ~/Desktop/Dawn-Task-7kxbfa51/deliverables-live
 zip -j Deliverables.zip "input 1.zip" "final output 1.zip" "final output 2.pdf"
 ```
