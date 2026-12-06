@@ -14,6 +14,7 @@ Look at this repo on the other computer. Type the code on the recording computer
 | `docs/NARRATION.md` | The same narration, readable in the browser. |
 | `docs/WHAT-TO-DO-AND-SAY.md` | The retake steps: type the code, say where and why, use Chrome and Terminal, then zip by hand. |
 | `docs/DELIVERABLES.md` | How to create the PDF and the three zip files on camera, and what comes back if you delete them. |
+| `docs/RELEASE-READINESS.md` | The summary text to type, then export as `final output 2.pdf`. |
 
 ## Order to type
 
