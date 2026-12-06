@@ -11,6 +11,7 @@ Look at this repo on the other computer. Type the code on the recording computer
 | `docs/01-what-to-type.docx` | The same code, plus the terminal commands, in order. |
 | `docs/02-narration.docx` | What to say out loud. Every line names the control and where it is on screen. |
 | `docs/NARRATION.md` | The same narration, readable in the browser. |
+| `docs/WHAT-TO-DO-AND-SAY.md` | The retake steps: type the code, say where and why, use Chrome and Terminal, then zip by hand. |
 
 ## Order to type
 
